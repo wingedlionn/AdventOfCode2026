@@ -19,6 +19,7 @@
     <ItemGroup>
       <Content Include="bin\Debug\net9.0\Resources\Day 2\input1.txt" />
       <Content Include="bin\Debug\net9.0\Resources\Day 2\input_real.text" />
+      <Content Include="bin\Debug\net9.0\Resources\Day 3\input.txt" />
     </ItemGroup>
 
     <ItemGroup>
