@@ -65,13 +65,7 @@ public class Day3
         try
         {
             using StreamReader sr = new("resources/Day 3/input.txt");
-            var hold = string.Empty;
-
-            while (!sr.EndOfStream)
-            {
-                hold += sr.ReadLine().TrimEnd() + "\n";
-            }
-            return hold;
+            return sr.ReadToEnd();
         }
         catch (Exception ex)
         {

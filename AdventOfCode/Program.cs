@@ -1,5 +1,5 @@
 ﻿using AdventOfCode;
 
-var day3 = new Day3();
+var day = new Day5();
 
-day3.Run();
+day.Run();
